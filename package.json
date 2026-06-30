@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "build": "babel src --watch -d dist"
+  },
+  "browserslist": "> 0.25%",
+  "devDependencies": {
+    "@babel/preset-env": "^8.0.2",
+    "babel": "^5.8.38"
+  }
+}
